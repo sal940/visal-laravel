@@ -10,6 +10,7 @@ class StudentController extends Controller
         ['name' => "John Doe", 'age' => 22, 'major' => 'Mathematics'],
         ['name' => "Jane Smith", 'age' => 21, 'major' => 'Physics'],
        ];
-       return view('students.index', compact('students'));
+        return view('students', compact('students'));
+
     }
 }

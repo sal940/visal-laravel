@@ -9,7 +9,7 @@
     <title>Students List</title>
      <h1>Student List</h1>
      <ul>
-        @foreach ($student as $student)
+        @foreach ($students as $student)
             <li>{{ $student["name"] }} - Age: {{ $student["age"] }}</li>
     
         @endforeach
